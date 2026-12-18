@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,follow">
+<link rel="canonical" href="https://ak-quiet-room.pages.dev/">
+<meta name="googlebot" content="noindex,follow">
+<meta name="theme-color" content="#0c0a10">
+<title>الغرفة الهادئة — Eng. Amer Karim</title>
+<meta name="description" content="The Quiet Room — a small atmospheric piece by Eng. Amer Karim.">
+<meta property="og:title" content="الغرفة الهادئة — Eng. Amer Karim">
+<meta property="og:description" content="The Quiet Room">
+<link rel="preload" href="fonts/Amiri-700-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="base.css">
+<style>
+:root{--ink:#0c0a10;--ink2:#241a1c;--paper:#f6efe6;--accent:#ffcf9e;--dim:#a89684;--gx:50%;--gy:44%}
+body::after{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;opacity:0.4;
+  background-image:url(assets/bg.webp);background-size:cover;background-position:center;
+  mix-blend-mode:screen;filter:saturate(.95)}
+.title{animation:rise 1.9s cubic-bezier(.2,.7,.2,1) backwards}
+.sub{animation:rise 2.4s .35s cubic-bezier(.2,.7,.2,1) backwards}
+@keyframes rise{from{opacity:0;transform:translate3d(0,22px,0)}to{opacity:1;transform:none}}
+</style>
+</head>
+<body data-layout="a" data-len="7">
+<canvas id="c"></canvas>
+<div id="grain"></div>
+<div id="vig"></div>
+<div id="stage">
+  <div class="mark">23 / 30</div>
+  <header class="head">
+    <h1 class="title" data-in="0" data-out="0.14">الغرفة الهادئة</h1>
+    <p class="sub" data-in="0" data-out="0.14">The Quiet Room</p>
+  </header>
+  <div class="lines">
+    <p class="line" data-in="0.060" data-out="0.254" data-shift="22">الغرفة دي فيها شباك واحد.</p>
+    <p class="line" data-in="0.204" data-out="0.398" data-shift="22">النور اللي بيدخل بيتغيّر على حسب الساعة.</p>
+    <p class="line" data-in="0.348" data-out="0.542" data-shift="22">الصبح أبيض، والعصر دهبي، والليل أزرق.</p>
+    <p class="line" data-in="0.492" data-out="0.686" data-shift="22">الغبار بس هو اللي بيفضل في نفس المكان.</p>
+    <p class="line dim" data-in="0.636" data-shift="22">وأنا قاعد هنا من ساعة.</p>
+  </div>
+  <div class="foot">بشمهندس <span>عامر كريم</span></div>
+  <div class="hint"><i></i><span>مرّر</span></div>
+</div>
+<div id="bar"></div>
+<button id="snd" aria-label="الصوت" title="الصوت"><i></i></button>
+<script src="engine.js"></script>
+<script src="scene.js"></script>
+</body></html>
